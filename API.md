@@ -16,10 +16,16 @@ id - идшник здания
 ```js
 // json
 {
-    total: 65,
+    total: 6.5,
     // Рейтинг пользователей
-    user: {
-        total: 12
+    userRating: {
+        rates: [
+            {
+                comment: "awesome",
+                rating: 9.9
+            }
+        ]
+        average: 1.2
     },
     // Инфраструктура
     infrastructure: {
