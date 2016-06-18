@@ -28,35 +28,41 @@ id - идшник здания
             banks: 49,
             // etc
         },
-        total: 89
+        rating: 8.9
     },
     auto: {
-        driveToCenterTime: 15, // минуты
-        driveToCenterInTraffic: 45 // минуты, в час пик
+        details: {
+            driveToCenterTime: 15, // минуты
+            driveToCenterInTraffic: 45, // минуты, в час пик
+        },
+        rating: 8.9
     },
     transport: {
         details: {
-            // @todo
+            nearestMetroStation: { name: "Курская", location: 12.345,45.678, walkTime: 5 },
+            nearestBusStop: { @todo },
+            timeToCenter: 25, // минуты до центра на общ.транспорте
         },
-        total: 89
+        rating: 8.9
     },
     education: {
         details: {
             // @todo
         },
-        total: 89
+        rating: 8.9
     },
-    price: {
+    apartments: {
         details: {
-            // @todo
+            averageRent: 30000, // RUR
+            averageCost: 10000000
         },
-        total: 89
+        rating: 8.9
     },
     ecology: {
         details: {
             // @todo
         },
-        total: 89
+        rating: 8.9
     },
     // etc
 }
