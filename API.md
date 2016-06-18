@@ -32,10 +32,8 @@ id - идшник здания
         total: 89
     },
     auto: {
-        details: {
-            // @todo
-        },
-        total: 34
+        driveToCenterTime: 15, // минуты
+        driveToCenterInTraffic: 45 // минуты, в час пик
     },
     transport: {
         details: {
